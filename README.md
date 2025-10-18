@@ -23,3 +23,4 @@ The goal is to analyze factors contributing to road accidents and build a model 
 4. Install requirements: `pip install dash pandas plotly`
 5. Run the app: `python app.py`
 6. Open `http://127.0.0.1:8050/` in your browser.
+

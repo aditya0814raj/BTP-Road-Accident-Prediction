@@ -113,3 +113,6 @@ app.layout = html.Div(style={'fontFamily': 'Arial, sans-serif', 'backgroundColor
 # --- 5. Run the App ---
 if __name__ == '__main__':
     app.run(debug=False) # <-- This hides the Dev Tools
+
+    #..\venv\Scripts\activate
+    #python app.py
