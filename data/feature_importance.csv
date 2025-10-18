@@ -1,0 +1,173 @@
+feature,importance
+Hour,0.07840274367273316
+Number_of_casualties,0.05658653170630142
+Number_of_vehicles_involved,0.044591343163771544
+Light_conditions_Daylight,0.021304698741492864
+Vehicle_movement_Going straight,0.02127680338934563
+Educational_level_Junior high school,0.019852985145951296
+Lanes_or_Medians_Two-way (divided with broken lines road marking),0.019471162190915187
+Driving_experience_5-10yr,0.019379507821177554
+Area_accident_occured_Other,0.01892839928920187
+Type_of_collision_Vehicle with vehicle collision,0.018764995064214158
+Age_band_of_driver_31-50,0.01753736241312144
+Types_of_Junction_Y Shape,0.01714140866782517
+Area_accident_occured_Office areas,0.016769801155110745
+Types_of_Junction_No junction,0.016446418753663653
+Lanes_or_Medians_Undivided Two way,0.015930389842798612
+Sex_of_casualty_Male,0.01575983707587003
+Cause_of_accident_No distancing,0.01575573952544318
+Age_band_of_driver_Unknown,0.01551582847553337
+Road_allignment_Tangent road with flat terrain,0.01481564349469423
+Age_band_of_casualty_31-50,0.014766378813854722
+Fitness_of_casuality_Normal,0.014596577694082282
+Owner_of_vehicle_Owner,0.013221436160418718
+Driving_experience_Above 10yr,0.013195316052063635
+Road_surface_conditions_Wet or damp,0.01294463569065668
+Sex_of_casualty_Unknown,0.012829142338319255
+Type_of_vehicle_Lorry (41?100Q),0.012661364193710835
+Fitness_of_casuality_Unknown,0.01247249819060601
+Day_of_week_Thursday,0.012381655693434059
+Day_of_week_Sunday,0.012339724748809155
+Driving_experience_2-5yr,0.012255756027998605
+Weather_conditions_Normal,0.012160318590134516
+Age_band_of_casualty_Unknown,0.012080574456423918
+Day_of_week_Monday,0.012039726170809435
+Work_of_casuality_Self-employed,0.011175058633897561
+Educational_level_Elementary school,0.011011000153007332
+Work_of_casuality_Unknown,0.010898361452793843
+Driving_experience_Below 1yr,0.010717611844831729
+Cause_of_accident_Changing lane to the right,0.01061643722484689
+Area_accident_occured_Residential areas,0.010394098599979747
+Day_of_week_Tuesday,0.010205683432915084
+Pedestrian_movement_Not a Pedestrian,0.010179793974155213
+Day_of_week_Saturday,0.009861701638312048
+Age_band_of_driver_Over 51,0.00940692324915235
+Day_of_week_Wednesday,0.0091596752235293
+Type_of_collision_Collision with roadside objects,0.008912787557684062
+Lanes_or_Medians_other,0.008822447466297395
+Vehicle_driver_relation_Owner,0.008589410817466427
+Cause_of_accident_Driving carelessly,0.008516672836632417
+Type_of_vehicle_Other,0.007947746042021185
+Area_accident_occured_ Church areas,0.007863372109871192
+Age_band_of_casualty_Under 18,0.0076080634485115204
+Cause_of_accident_No priority to vehicle,0.007327974950141711
+Educational_level_High school,0.007184949003068598
+Cause_of_accident_Moving Backward,0.007095917859532183
+Sex_of_driver_Male,0.0069456666737091576
+Age_band_of_casualty_Over 51,0.006468306060885872
+Type_of_vehicle_Unknown,0.005910745790617777
+Types_of_Junction_Unknown,0.005718424755218305
+Weather_conditions_Raining,0.0055620921599963576
+Vehicle_movement_Moving Backward,0.005538728056291243
+Vehicle_movement_Other,0.0054823346313573225
+Type_of_collision_Collision with pedestrians,0.005080507468472594
+Lanes_or_Medians_One way,0.004769254472966187
+Cause_of_accident_No priority to pedestrian,0.004549122253479054
+Age_band_of_driver_Under 18,0.004341550679391888
+Driving_experience_Unknown,0.004290265470342848
+Educational_level_Unknown,0.003908264339407206
+Type_of_vehicle_Pick up upto 10Q,0.003765162548976948
+Type_of_vehicle_Public (12 seats),0.003427204988759631
+Type_of_vehicle_Stationwagen,0.0032528705237881827
+Vehicle_movement_Reversing,0.0028361746785226178
+Type_of_vehicle_Lorry (11?40Q),0.0027769222397088
+Types_of_Junction_Other,0.0027683003827809697
+Work_of_casuality_Employee,0.0026702854149649497
+Lanes_or_Medians_Unknown,0.0026102696898685457
+Vehicle_driver_relation_Unknown,0.002567327723465427
+Area_accident_occured_ Industrial areas,0.002442021046350553
+Type_of_vehicle_Public (13?45 seats),0.0023349298524964804
+Vehicle_movement_Turnover,0.002205341311409853
+Type_of_collision_Rollover,0.002175377461860128
+Area_accident_occured_School areas,0.002123777893891298
+Road_allignment_Tangent road with mild grade and flat terrain,0.0021128227635897057
+Cause_of_accident_Other,0.0021025221168819793
+Owner_of_vehicle_Unknown,0.001986216381965024
+Work_of_casuality_Other,0.0019030032970547177
+Road_allignment_Steep grade downward with mountainous terrain,0.0018744694389439354
+Type_of_vehicle_Long lorry,0.0018601866001242016
+Type_of_vehicle_Public (> 45 seats),0.001798027115640033
+Weather_conditions_Unknown,0.0016929733200251927
+Area_accident_occured_  Recreational areas,0.0016828031399650572
+Cause_of_accident_Overtaking,0.0016651663915846868
+Vehicle_movement_Unknown,0.0016542317870430958
+Pedestrian_movement_Crossing from nearside - masked by parked or statioNot a Pedestrianry vehicle,0.0015913155820066296
+Vehicle_movement_Getting off,0.0015700149699281426
+Pedestrian_movement_Unknown or other,0.0014375485587262815
+Area_accident_occured_ Outside rural areas,0.0014173389319532548
+Light_conditions_Darkness - no lighting,0.0014105184889211513
+Road_surface_type_Earth roads,0.0013790586972805387
+Road_allignment_Tangent road with mountainous terrain and,0.0013610991810269026
+Cause_of_accident_Driving under the influence of drugs,0.0013270747262043054
+Owner_of_vehicle_Organization,0.0011410024031820482
+Cause_of_accident_Driving to the left,0.0011287664265441184
+Area_accident_occured_Unknown,0.0011134376274999848
+Type_of_vehicle_Taxi,0.0010568210998800635
+Weather_conditions_Other,0.0010318055934731539
+Age_band_of_casualty_5,0.0009333144572272534
+Educational_level_Writing & reading,0.0008552606670159194
+Cause_of_accident_Getting off the vehicle improperly,0.0008118860572064087
+Road_surface_type_Gravel roads,0.000770077061907845
+Lanes_or_Medians_Two-way (divided with solid lines road marking),0.0006935469599885935
+Cause_of_accident_Driving at high speed,0.0006724025346848163
+Types_of_Junction_O Shape,0.00066424931588637
+Type_of_vehicle_Motorcycle,0.0006585152730142199
+Road_surface_type_Other,0.0006223501212360638
+Road_allignment_Gentle horizontal curve,0.000596264554545977
+Sex_of_driver_Unknown,0.0005920221527301909
+Cause_of_accident_Overturning,0.0005737007093375666
+Type_of_collision_Unknown,0.0005647608005217291
+Road_surface_type_Unknown,0.0005433635431407758
+Weather_conditions_Windy,0.0005426604278304392
+Driving_experience_No Licence,0.00046475487389073804
+Area_accident_occured_ Hospital areas,0.00040430201601257646
+Work_of_casuality_Student,0.00040320271689596183
+Type_of_vehicle_Special vehicle,0.00038184162874657407
+Road_allignment_Unknown,0.00037671107203544397
+Vehicle_movement_Overtaking,0.0003423474127875183
+Cause_of_accident_Turnover,0.0003208671260422444
+Vehicle_driver_relation_Other,0.0003173119638619448
+Type_of_vehicle_Ridden horse,0.0002961051209637937
+Vehicle_movement_Stopping,0.00029105173508366225
+Pedestrian_movement_Crossing from offside - masked by  parked or statioNot a Pedestrianry vehicle,0.0002533458985597116
+Cause_of_accident_Overloading,0.00023973249871281002
+Road_surface_type_Asphalt roads with some distress,0.0002383524574890958
+Types_of_Junction_T Shape,0.00023414430293660566
+Cause_of_accident_Overspeed,0.00022208760629351034
+Road_allignment_Sharp reverse curve,0.0002036632468900189
+Light_conditions_Darkness - lights unlit,0.0001980691976658454
+Type_of_collision_Collision with roadside-parked vehicles,0.00018849834710009435
+Vehicle_movement_U-Turn,0.0001766609611983616
+Educational_level_Illiterate,0.0001714837678099295
+Weather_conditions_Snow,0.0001704681839699603
+Area_accident_occured_Rural village areas,0.00016257728263999958
+Work_of_casuality_Unemployed,0.0001587881902551929
+Driving_experience_unknown,0.00015706929521608576
+Road_surface_conditions_Snow,0.00015017665069042645
+Type_of_vehicle_Turbo,0.00014263858593920197
+Vehicle_movement_Waiting to go,0.00013888858197914377
+Cause_of_accident_Improper parking,0.0001335157745050955
+"Pedestrian_movement_In carriageway, statioNot a Pedestrianry - not crossing  (standing or playing)",0.00012487972927353001
+Weather_conditions_Raining and Windy,0.00011055507148533668
+Type_of_vehicle_Bajaj,0.00010461943625924911
+Road_allignment_Tangent road with rolling terrain,0.00010007679238487407
+Type_of_collision_Fall from vehicles,9.797252436659653e-05
+Cause_of_accident_Unknown,9.65290477844509e-05
+Fitness_of_casuality_Deaf,8.587811483133195e-05
+Road_allignment_Steep grade upward with mountainous terrain,8.493053382135712e-05
+Fitness_of_casuality_Other,8.049511720290964e-05
+Cause_of_accident_Drunk driving,7.965491348514834e-05
+Type_of_collision_Other,7.854951296972141e-05
+Area_accident_occured_Rural village areasOffice areas,6.480105631262856e-05
+Owner_of_vehicle_Other,6.122457101233389e-05
+Fitness_of_casuality_NormalNormal,5.7902663570615653e-05
+"Pedestrian_movement_Walking along in carriageway, back to traffic",5.306273117545961e-05
+Type_of_vehicle_Bicycle,5.052276529264442e-05
+Weather_conditions_Fog or mist,3.190092324400176e-05
+Type_of_collision_With Train,2.8228096454737194e-05
+Vehicle_movement_Parked,2.7498189169930432e-05
+Types_of_Junction_X Shape,1.7158965544665272e-05
+"Pedestrian_movement_Walking along in carriageway, facing traffic",1.616412193231144e-05
+"Pedestrian_movement_In carriageway, statioNot a Pedestrianry - not crossing  (standing or playing) - masked by parked or statioNot a Pedestrianry vehicle",1.554777956498395e-05
+Road_surface_conditions_Flood over 3cm. deep,3.6938758697621432e-06
+Area_accident_occured_Recreational areas,3.2771969866823575e-06
