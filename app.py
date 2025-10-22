@@ -63,16 +63,18 @@ app = dash.Dash(__name__)
 server = app.server
 
 # --- 5. Define the Dashboard Layout ---
+
 app.layout = html.Div(style={'fontFamily': 'Arial, sans-serif', 'backgroundColor': '#f4f4f4', 'padding': '20px'}, children=[
+     
+     html.H1("🚗 Road Accident Severity Dashboard",
+            style={'textAlign': 'center', 'color': '#DC143C'}),
     
-    html.H1(
-        children='Road Accident Severity Prediction Dashboard',
-        style={'textAlign': 'center', 'color': '#333'}
-    ),
     
     # --- NEW: Prediction Section ---
     html.Div(style={'backgroundColor': 'white', 'padding': '20px', 'borderRadius': '10px', 'boxShadow': '0 4px 8px 0 rgba(0,0,0,0.2)'}, children=[
-        html.H2('Live Accident Severity Prediction', style={'textAlign': 'center', 'color': '#555'}),
+
+    
+        html.H2("🔍 Live Accident Severity Prediction", style={'textAlign': 'center','color': '#003366'}),
         html.P('Select the accident conditions to predict the severity.', style={'textAlign': 'center'}),
         
         html.Div(style={'display': 'flex', 'justifyContent': 'space-around', 'flexWrap': 'wrap'}, children=[
@@ -115,7 +117,7 @@ app.layout = html.Div(style={'fontFamily': 'Arial, sans-serif', 'backgroundColor
     # --- END: Prediction Section ---
 
     html.Hr(),
-    html.H2('Model Findings & Feature Importance', style={'color': '#555'}),
+    html.H2('Model Findings & Feature Importance', style={'color': '#003366'}),
     html.P(
         "The model's predictions are based on features found to be important. The chart below (from a Random Forest model) "
         "shows that 'Hour', 'Number_of_casualties', and 'Light_conditions' are top predictors.",
@@ -124,12 +126,14 @@ app.layout = html.Div(style={'fontFamily': 'Arial, sans-serif', 'backgroundColor
     dcc.Graph(id='feature-importance-chart', figure=fig_importance, style={'height': '600px'}),
 
     html.Hr(),
-    html.H2('Exploratory Data Analysis', style={'color': '#555'}),
+    html.H2('Exploratory Data Analysis', style={'color': '#003366'}),
     html.Div(className='row', style={'display': 'flex'}, children=[
         dcc.Graph(id='severity-chart', figure=fig_severity, style={'width': '50%', 'display': 'inline-block'}),
         dcc.Graph(id='light-chart', figure=fig_light, style={'width': '50%', 'display': 'inline-block'})
     ])
 ])
+
+
 
 # --- 6. Define the Callback Function ---
 # This is the "brain" that connects the inputs to the output
